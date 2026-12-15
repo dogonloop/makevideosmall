@@ -1,5 +1,7 @@
 # Make Video Small
 
+[Download Make Video Small](https://makevideosmall.ghostofweb.com/)
+
 Make your videos and pictures smaller, on your own PC.
 
 Add a video and the app tries three sizes on it. You see how big each one will be, how it will look next to the original, and which one it suggests. Pick one and you're done. Nothing is uploaded, there is no account, and it is free.
