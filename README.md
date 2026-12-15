@@ -125,4 +125,4 @@ Make Video Small is under the MIT licence (`license.txt`). It includes other sof
 
 The full list ships with the app in `engine\THIRD-PARTY.txt`.
 
-Made by [Sahiljeet Singh Kalsi](https://ghostofweb.vercel.app/).
+Made by [Sahiljeet Singh Kalsi](https://ghostofweb.com/).
