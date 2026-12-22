@@ -2,7 +2,7 @@
 name = "make-video-small"
 version = "3.0.0"
 description = "Make Video Small - video and picture compression"
-authors = ["Sahiljeet Singh Kalsi (GhostofWeb)"]
+authors = ["Sahiljeet Singh Kalsi (Dog on Loop)"]
 edition = "2021"
 publish = false
 build = "build.rs"

@@ -28,7 +28,7 @@ VIAddVersionKey "ProductName" "${APP}"
 VIAddVersionKey "FileDescription" "${APP} installer"
 VIAddVersionKey "FileVersion" "${VERSION}"
 VIAddVersionKey "ProductVersion" "${VERSION}"
-VIAddVersionKey "LegalCopyright" "Sahiljeet Singh Kalsi (GhostofWeb)"
+VIAddVersionKey "LegalCopyright" "Sahiljeet Singh Kalsi (Dog on Loop)"
 
 !define MUI_ICON "..\app\assets\logo.ico"
 !define MUI_UNICON "..\app\assets\logo.ico"
@@ -53,7 +53,7 @@ Section "Install"
 
   WriteRegStr HKCU "${REG}" "DisplayName" "${APP}"
   WriteRegStr HKCU "${REG}" "DisplayVersion" "${VERSION}"
-  WriteRegStr HKCU "${REG}" "Publisher" "Sahiljeet Singh Kalsi (GhostofWeb)"
+  WriteRegStr HKCU "${REG}" "Publisher" "Sahiljeet Singh Kalsi (Dog on Loop)"
   WriteRegStr HKCU "${REG}" "DisplayIcon" "$INSTDIR\${EXE}"
   WriteRegStr HKCU "${REG}" "InstallLocation" "$INSTDIR"
   WriteRegStr HKCU "${REG}" "UninstallString" '"$INSTDIR\uninstall.exe"'
