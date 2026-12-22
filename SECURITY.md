@@ -11,4 +11,4 @@ Only the latest stable release of Make Video Small is supported for security upd
 ## Reporting a Vulnerability
 If you discover a security vulnerability within this project, please **do not** open a public issue. Instead, please report it privately to the maintainer:
 
-* **Contact:** Reach out to Sahiljeet Singh Kalsi via GitHub profile or personal website (ghostofweb.com).
+* **Contact:** Reach out to Sahiljeet Singh Kalsi via GitHub profile or personal website (dogonloop.com).

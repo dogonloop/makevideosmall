@@ -1,6 +1,6 @@
 # Make Video Small
 
-[Download Make Video Small](https://makevideosmall.ghostofweb.com/)
+[Download Make Video Small](https://makevideosmall.dogonloop.com/)
 
 Make your videos and pictures smaller, on your own PC.
 
@@ -10,7 +10,7 @@ Add a video and the app tries three sizes on it. You see how big each one will b
 
 ## Download
 
-**[Download the latest version for Windows](https://github.com/ghostofweb/makevideosmall/releases/latest)**: get `MakeVideoSmall-3.0.0-setup.exe` and run it.
+**[Download the latest version for Windows](https://github.com/dogonloop/makevideosmall/releases/latest)**: get `MakeVideoSmall-3.0.0-setup.exe` and run it.
 
 - Windows 10 or 11, 64-bit.
 - It installs for you only and does not ask for an administrator password.
@@ -85,7 +85,7 @@ Rust runs everything you click on and wait for: reading your files, working out 
 You need [Rust](https://rustup.rs) and the Microsoft C++ Build Tools ("Desktop development with C++"), and ffmpeg on your `PATH` or in `engine\`.
 
 ```powershell
-git clone https://github.com/ghostofweb/makevideosmall.git
+git clone https://github.com/dogonloop/makevideosmall.git
 cd makevideosmall
 cargo run -p make-video-small
 ```
@@ -127,4 +127,4 @@ Make Video Small is under the MIT licence (`license.txt`). It includes other sof
 
 The full list ships with the app in `engine\THIRD-PARTY.txt`.
 
-Made by [Sahiljeet Singh Kalsi](https://ghostofweb.com/).
+Made by [Sahiljeet Singh Kalsi](https://dogonloop.com/).
